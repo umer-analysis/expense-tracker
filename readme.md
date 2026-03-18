@@ -68,7 +68,8 @@ python expense_tracker.py
 === EXPENSE TRACKER ===
 1. Add Expense
 2. Show Report
-3. Save & Quit
+3. Save Data
+4. Quit
 
 Choose: 1
 ```
